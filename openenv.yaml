@@ -1,0 +1,21 @@
+name: code-review-env
+version: "1.0.0"
+description: >
+  A real-world code review environment where an AI agent reviews Python
+  code diff hunks, classifies issues by type and severity, and writes
+  corrected code. Three tasks from easy classification to hard fix generation.
+tags:
+  - openenv
+  - code-review
+  - software-engineering
+  - real-world
+tasks:
+  - id: easy_classify
+    description: Classify 5 code diff hunks by issue type only
+    difficulty: easy
+  - id: medium_severity
+    description: Classify and rate severity of 8 hunks with fix suggestions
+    difficulty: medium
+  - id: hard_write_fix
+    description: Full review plus write corrected code for 12 hunks
+    difficulty: hard
